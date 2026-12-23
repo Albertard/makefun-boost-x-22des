@@ -2,8 +2,9 @@
 // Reads POSTS.json beside the bot dir, checks that it names one to four
 // distinct X status addresses all from a single account, then writes a
 // normalized copy and a short receipt into the output directory.
-// The scored entry is the quote posts themselves; this program only
-// proves the list is well formed and needs no network.
+// The scored entry is the four quote posts themselves, each answering a
+// different @makefunai post with its own play code; this program only
+// proves the list is well formed and needs no network to do it.
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
